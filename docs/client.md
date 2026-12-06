@@ -1,6 +1,6 @@
-# TurboBulk Client
+# TurboBulk Python Client
 
-Python client library for the TurboBulk NetBox plugin.
+Python client library for the TurboBulk NetBox plugin. Writing Go? See the [TurboBulk Go client](/turbobulk/go/).
 
 TurboBulk provides high-performance bulk data operations for NetBox. Both JSONL and Parquet formats are supported—JSONL is easier to create (any language), while Parquet offers faster throughput for large datasets.
 

@@ -41,6 +41,8 @@ You should see a list of available models with their schemas.
 
 ### Using the Python Client
 
+The examples below use the Python client. If you work in Go, the [Go client quickstart](/turbobulk/go/quickstart/) covers the same first load with the `netbox-turbobulk-go` module.
+
 ```python
 from turbobulk_client import TurboBulkClient
 import gzip
